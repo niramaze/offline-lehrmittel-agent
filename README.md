@@ -297,7 +297,7 @@ So bleibt das Repository sauber und GitHub-kompatibel.
 Lehrmittel-PDFs, die daraus erzeugte Datenbank, KI-Modelle und die llama.cpp-Laufzeit sind **nicht** im Repository (Urheberrecht bzw. Dateigroesse). Eigene PDFs kommen in den Ordner `input/`, Modelle in `models/`.
 ## Lizenz
 
-Copyright (c) 2026 Nico Mazenauer ([niramaze](https://github.com/niramaze)).
+Copyright (c) 2026 [niramaze](https://github.com/niramaze).
 
 Freigegeben unter der **PolyForm Noncommercial License 1.0.0** ([LICENSE.md](LICENSE.md)):
 
